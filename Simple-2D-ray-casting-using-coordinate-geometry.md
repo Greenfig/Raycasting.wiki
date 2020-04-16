@@ -1,3 +1,3 @@
-Welcome to the Raytrace wiki!
+Welcome to the Raycasting wiki!
 
 ![example](https://github.com/Greenfig/Raytrace/blob/master/example.gif)
